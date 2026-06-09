@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 class="mb-4">
+Dashboard
+</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+
+<div class="card card-dashboard">
+
+<div class="card-body">
+
+<h5>Total Productos</h5>
+
+<h1>{{ total_productos }}</h1>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card card-dashboard">
+
+<div class="card-body">
+
+<h5>Usuario</h5>
+
+<h3>{{ usuario.username }}</h3>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}
